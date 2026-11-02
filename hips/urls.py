@@ -7,5 +7,5 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('login/', auth_views.LoginView.as_view(), name='login'),
     path('login/',include('home.urls')),
-    path('login/home/bruh',views.bruh)
+    path('login/home/command',views.command)
 ]

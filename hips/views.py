@@ -44,7 +44,7 @@ def home(request):
 from django.core.mail import send_mail
 from .settings import *
     
-def bruh(request):
+def command(request):
     input = request.GET['msg']
     print(input)
     if input in funclist:

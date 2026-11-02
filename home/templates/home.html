@@ -128,7 +128,7 @@
     function botResponse(rawText) {
 
       // Bot Response
-      $.get("../home/bruh", { msg: rawText }).done(function (data) {
+      $.get("../home/command", { msg: rawText }).done(function (data) {
         console.log(rawText);
         console.log(data);
         const msgText = data;

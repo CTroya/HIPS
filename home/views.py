@@ -23,12 +23,12 @@ def usuarios_conectados(msg):
 
 def home(request):
     return render(request, 'home.html')
-def bruh(request):
+def command(request):
     input = request.GET['msg']
     return HttpResponse(usuarios_conectados())
 
 def home(request):
     return render(request, 'home.html')
-def bruh(request):
+def command(request):
     input = request.GET['msg']
     return HttpResponse(usuarios_conectados(input)) 
